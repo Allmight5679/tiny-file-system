@@ -1,0 +1,17 @@
+# Build artifacts
+tinyfs
+build/
+*.o
+*.out
+*.a
+*.so
+*.dylib
+*.dSYM/
+
+# Editor/OS junk
+.vscode/
+.DS_Store
+Thumbs.db
+
+# C tooling
+compile_commands.json
